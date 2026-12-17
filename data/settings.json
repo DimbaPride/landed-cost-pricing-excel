@@ -1,0 +1,34 @@
+{
+  "_note": "FICTITIOUS demo data. Rates, fees and duties are examples, not real tariffs.",
+  "base_currency": "USD",
+  "fx_to_base": {
+    "USD": 1,
+    "CNY": 0.1408,
+    "EUR": 1.0815
+  },
+  "shipment": {
+    "freight": 4850.0,
+    "broker_fee": 395.0,
+    "insurance_pct": 0.005,
+    "customs_fee_pct": 0.003464,
+    "fx_shock_pct": 0.0
+  },
+  "channels": [
+    {
+      "name": "Amazon",
+      "fee_pct": 0.15,
+      "fixed_fee": 3.45
+    },
+    {
+      "name": "Shopify",
+      "fee_pct": 0.029,
+      "fixed_fee": 0.3
+    },
+    {
+      "name": "Wholesale",
+      "fee_pct": 0.0,
+      "fixed_fee": 0.0
+    }
+  ],
+  "min_margin": 0.2
+}

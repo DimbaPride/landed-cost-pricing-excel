@@ -1,0 +1,473 @@
+﻿{
+    "excel_version":  "16.0",
+    "base":  [
+                 {
+                     "sku":  "SKU-001",
+                     "landed_unit":  15.492322273508284,
+                     "target_price":  23.535502643082392,
+                     "list_price":  23.99,
+                     "net_margin":  0.31271228538940044,
+                     "flags":  "",
+                     "error":  "$23,99"
+                 },
+                 {
+                     "sku":  "SKU-002",
+                     "landed_unit":  14.880890390429563,
+                     "target_price":  21.258414843470806,
+                     "list_price":  21.99,
+                     "net_margin":  0.32328829511461737,
+                     "flags":  "",
+                     "error":  "$21,99"
+                 },
+                 {
+                     "sku":  "SKU-003",
+                     "landed_unit":  13.893733546287981,
+                     "target_price":  28.906222577146639,
+                     "list_price":  28.99,
+                     "net_margin":  0.251733923894861,
+                     "flags":  "",
+                     "error":  "$28,99"
+                 },
+                 {
+                     "sku":  "SKU-004",
+                     "landed_unit":  6.3003821815164693,
+                     "target_price":  11.559338321394868,
+                     "list_price":  11.99,
+                     "net_margin":  0.42050940938144543,
+                     "flags":  "",
+                     "error":  "$11,99"
+                 },
+                 {
+                     "sku":  "SKU-005",
+                     "landed_unit":  7.1564546010891412,
+                     "target_price":  9.541939468118855,
+                     "list_price":  9.99,
+                     "net_margin":  0.28363817806915503,
+                     "flags":  "",
+                     "error":  "$9,99"
+                 },
+                 {
+                     "sku":  "SKU-006",
+                     "landed_unit":  10.561846466639077,
+                     "target_price":  31.137436592531287,
+                     "list_price":  31.99,
+                     "net_margin":  0.41199292070524923,
+                     "flags":  "ABOVE MARKET",
+                     "error":  "$31,99"
+                 },
+                 {
+                     "sku":  "SKU-007",
+                     "landed_unit":  11.887156793260369,
+                     "target_price":  21.343532037233572,
+                     "list_price":  21.99,
+                     "net_margin":  0.41678641231194324,
+                     "flags":  "",
+                     "error":  "$21,99"
+                 },
+                 {
+                     "sku":  "SKU-008",
+                     "landed_unit":  9.4111722404440563,
+                     "target_price":  13.444531772062938,
+                     "list_price":  13.99,
+                     "net_margin":  0.32729290632994595,
+                     "flags":  "",
+                     "error":  "$13,99"
+                 },
+                 {
+                     "sku":  "SKU-009",
+                     "landed_unit":  5.4537533084156555,
+                     "target_price":  14.839588847359426,
+                     "list_price":  14.99,
+                     "net_margin":  0.25602045974545323,
+                     "flags":  "",
+                     "error":  "$14,99"
+                 },
+                 {
+                     "sku":  "SKU-010",
+                     "landed_unit":  5.0395062268407624,
+                     "target_price":  7.4056951828582,
+                     "list_price":  7.99,
+                     "net_margin":  0.30272637961942905,
+                     "flags":  "",
+                     "error":  "$7,99"
+                 },
+                 {
+                     "sku":  "SKU-011",
+                     "landed_unit":  3.1407429582648314,
+                     "target_price":  4.4867756546640454,
+                     "list_price":  4.99,
+                     "net_margin":  0.37059259353410196,
+                     "flags":  "",
+                     "error":  "$4,99"
+                 },
+                 {
+                     "sku":  "SKU-012",
+                     "landed_unit":  8.2997053389542472,
+                     "target_price":  23.499410677908493,
+                     "list_price":  23.99,
+                     "net_margin":  0.36022487123992308,
+                     "flags":  "ABOVE MARKET",
+                     "error":  "$23,99"
+                 },
+                 {
+                     "sku":  "SKU-013",
+                     "landed_unit":  4.7560833423328628,
+                     "target_price":  7.0125982556627777,
+                     "list_price":  7.99,
+                     "net_margin":  0.33819858043393464,
+                     "flags":  "",
+                     "error":  "$7,99"
+                 },
+                 {
+                     "sku":  "SKU-014",
+                     "landed_unit":  10.893608236460512,
+                     "target_price":  15.562297480657875,
+                     "list_price":  15.99,
+                     "net_margin":  0.31872368752592173,
+                     "flags":  "",
+                     "error":  "$15,99"
+                 },
+                 {
+                     "sku":  "SKU-015",
+                     "landed_unit":  6.5345503268772065,
+                     "target_price":  19.969100653754413,
+                     "list_price":  19.99,
+                     "net_margin":  0.350522745028654,
+                     "flags":  "",
+                     "error":  "$19,99"
+                 },
+                 {
+                     "sku":  "SKU-016",
+                     "landed_unit":  2.586885360822885,
+                     "target_price":  4.3023626837896938,
+                     "list_price":  4.99,
+                     "net_margin":  0.39246585955453217,
+                     "flags":  "",
+                     "error":  "$4,99"
+                 },
+                 {
+                     "sku":  "SKU-017",
+                     "landed_unit":  16.090571487859414,
+                     "target_price":  26.817619146432357,
+                     "list_price":  26.99,
+                     "net_margin":  0.40383210493295979,
+                     "flags":  "",
+                     "error":  "$26,99"
+                 },
+                 {
+                     "sku":  "SKU-018",
+                     "landed_unit":  10.409934163756068,
+                     "target_price":  30.799853697235712,
+                     "list_price":  30.99,
+                     "net_margin":  0.40276107893655805,
+                     "flags":  "ABOVE MARKET",
+                     "error":  "$30,99"
+                 },
+                 {
+                     "sku":  "SKU-019",
+                     "landed_unit":  4.4869059032309231,
+                     "target_price":  7.1339879332800633,
+                     "list_price":  7.99,
+                     "net_margin":  0.37188787193605477,
+                     "flags":  "",
+                     "error":  "$7,99"
+                 },
+                 {
+                     "sku":  "SKU-020",
+                     "landed_unit":  14.174827785304977,
+                     "target_price":  18.899770380406636,
+                     "list_price":  18.99,
+                     "net_margin":  0.25356357107398747,
+                     "flags":  "",
+                     "error":  "$18,99"
+                 },
+                 {
+                     "sku":  "SKU-021",
+                     "landed_unit":  3.6710221521549196,
+                     "target_price":  14.242044304309839,
+                     "list_price":  14.99,
+                     "net_margin":  0.37494848884890458,
+                     "flags":  "ABOVE MARKET",
+                     "error":  "$14,99"
+                 },
+                 {
+                     "sku":  "SKU-022",
+                     "landed_unit":  6.6701253525089843,
+                     "target_price":  12.20687452278281,
+                     "list_price":  12.99,
+                     "net_margin":  0.4344237603919181,
+                     "flags":  "",
+                     "error":  "$12,99"
+                 },
+                 {
+                     "sku":  "SKU-023",
+                     "landed_unit":  6.7209972138554406,
+                     "target_price":  11.201662023092402,
+                     "list_price":  11.99,
+                     "net_margin":  0.43944977365676058,
+                     "flags":  "",
+                     "error":  "$11,99"
+                 },
+                 {
+                     "sku":  "SKU-024",
+                     "landed_unit":  9.9230533931506688,
+                     "target_price":  26.74610678630134,
+                     "list_price":  26.99,
+                     "net_margin":  0.354518214407163,
+                     "flags":  "",
+                     "error":  "$26,99"
+                 },
+                 {
+                     "sku":  "SKU-025",
+                     "landed_unit":  12.200973538398385,
+                     "target_price":  21.893123534848314,
+                     "list_price":  21.99,
+                     "net_margin":  0.40251552804009166,
+                     "flags":  "",
+                     "error":  "$21,99"
+                 }
+             ],
+    "summary":  {
+                    "SKUs":  25,
+                    "Units":  9600,
+                    "Goods (FOB)":  73032.5362,
+                    "Freight":  4850,
+                    "Insurance":  365.16268099999996,
+                    "Duty":  3876.3460990000008,
+                    "Customs fee":  252.9847053968,
+                    "Broker":  395.00000000000011,
+                    "Total landed cost":  82772.0296853968,
+                    "Landed cost uplift over FOB":  0.13335828100950975,
+                    "Expected revenue (all units sold)":  165254,
+                    "Expected profit (after channel fees)":  56695.9028146032,
+                    "SKUs below minimum margin":  0,
+                    "SKUs priced above market":  4
+                },
+    "fx_shock_10pct":  [
+                           {
+                               "sku":  "SKU-001",
+                               "landed_unit":  16.961984990926311,
+                               "target_price":  25.725760046089881,
+                               "list_price":  25.99,
+                               "net_margin":  0.30682204729025336,
+                               "flags":  "",
+                               "error":  "$25,99"
+                           },
+                           {
+                               "sku":  "SKU-002",
+                               "landed_unit":  16.341949987382865,
+                               "target_price":  23.34564283911838,
+                               "list_price":  23.99,
+                               "net_margin":  0.3188015845192636,
+                               "flags":  "",
+                               "error":  "$23,99"
+                           },
+                           {
+                               "sku":  "SKU-003",
+                               "landed_unit":  15.188158992058939,
+                               "target_price":  31.063598320098237,
+                               "list_price":  31.99,
+                               "net_margin":  0.26737546132982365,
+                               "flags":  "ABOVE MARKET",
+                               "error":  "$31,99"
+                           },
+                           {
+                               "sku":  "SKU-004",
+                               "landed_unit":  6.8951789481288266,
+                               "target_price":  12.601013919665196,
+                               "list_price":  12.99,
+                               "net_margin":  0.41709861831186862,
+                               "flags":  "",
+                               "error":  "$12,99"
+                           },
+                           {
+                               "sku":  "SKU-005",
+                               "landed_unit":  7.7640160802597844,
+                               "target_price":  10.352021440346379,
+                               "list_price":  10.99,
+                               "net_margin":  0.29353811826571574,
+                               "flags":  "",
+                               "error":  "$10,99"
+                           },
+                           {
+                               "sku":  "SKU-006",
+                               "landed_unit":  11.584835860468688,
+                               "target_price":  33.410746356597087,
+                               "list_price":  33.99,
+                               "net_margin":  0.40766884788265112,
+                               "flags":  "ABOVE MARKET",
+                               "error":  "$33,99"
+                           },
+                           {
+                               "sku":  "SKU-007",
+                               "landed_unit":  13.029890404425837,
+                               "target_price":  23.344816820360489,
+                               "list_price":  23.99,
+                               "net_margin":  0.415356381641274,
+                               "flags":  "",
+                               "error":  "$23,99"
+                           },
+                           {
+                               "sku":  "SKU-008",
+                               "landed_unit":  10.323825530833721,
+                               "target_price":  14.748322186905318,
+                               "list_price":  14.99,
+                               "net_margin":  0.31128582182563569,
+                               "flags":  "",
+                               "error":  "$14,99"
+                           },
+                           {
+                               "sku":  "SKU-009",
+                               "landed_unit":  5.9602683043627769,
+                               "target_price":  15.683780507271296,
+                               "list_price":  15.99,
+                               "net_margin":  0.26149041248512966,
+                               "flags":  "",
+                               "error":  "$15,99"
+                           },
+                           {
+                               "sku":  "SKU-010",
+                               "landed_unit":  5.5250140780067634,
+                               "target_price":  8.0790763911328209,
+                               "list_price":  8.99,
+                               "net_margin":  0.32305627608378606,
+                               "flags":  "",
+                               "error":  "$8,99"
+                           },
+                           {
+                               "sku":  "SKU-011",
+                               "landed_unit":  3.4050553434962811,
+                               "target_price":  4.8643647764232592,
+                               "list_price":  4.99,
+                               "net_margin":  0.31762417966006395,
+                               "flags":  "",
+                               "error":  "$4,99"
+                           },
+                           {
+                               "sku":  "SKU-012",
+                               "landed_unit":  9.1135066294687324,
+                               "target_price":  25.127013258937467,
+                               "list_price":  25.99,
+                               "net_margin":  0.36660228436057207,
+                               "flags":  "ABOVE MARKET",
+                               "error":  "$25,99"
+                           },
+                           {
+                               "sku":  "SKU-013",
+                               "landed_unit":  5.2212952862035111,
+                               "target_price":  7.6578298005596546,
+                               "list_price":  7.99,
+                               "net_margin":  0.27997430710844673,
+                               "flags":  "",
+                               "error":  "$7,99"
+                           },
+                           {
+                               "sku":  "SKU-014",
+                               "landed_unit":  11.968138455820155,
+                               "target_price":  17.097340651171649,
+                               "list_price":  17.99,
+                               "net_margin":  0.33473382680265951,
+                               "flags":  "",
+                               "error":  "$17,99"
+                           },
+                           {
+                               "sku":  "SKU-015",
+                               "landed_unit":  7.0722226777791981,
+                               "target_price":  21.044445355558395,
+                               "list_price":  21.99,
+                               "net_margin":  0.37149965085133246,
+                               "flags":  "",
+                               "error":  "$21,99"
+                           },
+                           {
+                               "sku":  "SKU-016",
+                               "landed_unit":  2.82022842945529,
+                               "target_price":  4.6501168844341132,
+                               "list_price":  4.99,
+                               "net_margin":  0.34570372155204615,
+                               "flags":  "",
+                               "error":  "$4,99"
+                           },
+                           {
+                               "sku":  "SKU-017",
+                               "landed_unit":  17.523132350737992,
+                               "target_price":  29.205220584563321,
+                               "list_price":  29.99,
+                               "net_margin":  0.41570082191603891,
+                               "flags":  "",
+                               "error":  "$29,99"
+                           },
+                           {
+                               "sku":  "SKU-018",
+                               "landed_unit":  11.317141301953745,
+                               "target_price":  32.815869559897216,
+                               "list_price":  32.99,
+                               "net_margin":  0.40237522576678564,
+                               "flags":  "ABOVE MARKET",
+                               "error":  "$32,99"
+                           },
+                           {
+                               "sku":  "SKU-019",
+                               "landed_unit":  4.9270744751601914,
+                               "target_price":  7.789976863129942,
+                               "list_price":  7.99,
+                               "net_margin":  0.31679793802751055,
+                               "flags":  "",
+                               "error":  "$7,99"
+                           },
+                           {
+                               "sku":  "SKU-020",
+                               "landed_unit":  15.576394752230573,
+                               "target_price":  20.768526336307431,
+                               "list_price":  20.99,
+                               "net_margin":  0.25791354205666628,
+                               "flags":  "",
+                               "error":  "$20,99"
+                           },
+                           {
+                               "sku":  "SKU-021",
+                               "landed_unit":  3.6695225648861736,
+                               "target_price":  14.239045129772347,
+                               "list_price":  14.99,
+                               "net_margin":  0.37504852802627253,
+                               "flags":  "ABOVE MARKET",
+                               "error":  "$14,99"
+                           },
+                           {
+                               "sku":  "SKU-022",
+                               "landed_unit":  6.66743518383293,
+                               "target_price":  12.202163194103207,
+                               "list_price":  12.99,
+                               "net_margin":  0.43463085574804233,
+                               "flags":  "",
+                               "error":  "$12,99"
+                           },
+                           {
+                               "sku":  "SKU-023",
+                               "landed_unit":  6.7181661748602011,
+                               "target_price":  11.196943624767002,
+                               "list_price":  11.99,
+                               "net_margin":  0.43968589033693067,
+                               "flags":  "",
+                               "error":  "$11,99"
+                           },
+                           {
+                               "sku":  "SKU-024",
+                               "landed_unit":  10.814015572012231,
+                               "target_price":  28.52803114402446,
+                               "list_price":  28.99,
+                               "net_margin":  0.35796772776777408,
+                               "flags":  "ABOVE MARKET",
+                               "error":  "$28,99"
+                           },
+                           {
+                               "sku":  "SKU-025",
+                               "landed_unit":  13.343005416350282,
+                               "target_price":  23.893179363135349,
+                               "list_price":  23.99,
+                               "net_margin":  0.40230448452062184,
+                               "flags":  "",
+                               "error":  "$23,99"
+                           }
+                       ]
+}
