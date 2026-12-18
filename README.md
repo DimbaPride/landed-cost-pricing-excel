@@ -54,3 +54,5 @@ Replace `data/products.csv` and `data/settings.json` (or type straight into the 
 Built by **Caio B. · AI Automation**. Need this for your own catalogue? [Upwork](https://www.upwork.com/freelancers/~01975cca92b38f6d58) · [GitHub](https://github.com/DimbaPride)
 
 MIT license.
+
+**Fixed price:** [a pricing and margin spreadsheet with live formulas and AI answers, from US$79 on Upwork](https://www.upwork.com/services/product/development-it-a-pricing-and-margin-spreadsheet-with-live-formulas-and-ai-answers-2133902747753729003).
